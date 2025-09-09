@@ -1,0 +1,249 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* LLMatic Premium Design System - Inspired by the logo's navy/teal colors */
+
+@layer base {
+  :root {
+    /* Brand colors from LLMatic logo */
+    --background: 0 0% 100%;
+    --foreground: 210 85% 15%;
+    
+    /* Premium gradients and surfaces */
+    --card: 0 0% 100%;
+    --card-foreground: 210 85% 15%;
+    --glass: 0 0% 98%;
+    --glass-border: 0 0% 90%;
+    
+    /* Popover surfaces */
+    --popover: 0 0% 100%;
+    --popover-foreground: 210 85% 15%;
+    
+    /* Primary brand colors - Navy from logo */
+    --primary: 210 85% 15%;
+    --primary-foreground: 0 0% 100%;
+    --primary-glow: 210 85% 25%;
+    
+    /* Secondary - Teal accent from logo */
+    --secondary: 180 100% 42%;
+    --secondary-foreground: 0 0% 100%;
+    --secondary-glow: 180 100% 52%;
+    
+    /* Muted surfaces */
+    --muted: 210 40% 98%;
+    --muted-foreground: 210 20% 45%;
+    
+    /* Accent colors */
+    --accent: 180 100% 42%;
+    --accent-foreground: 0 0% 100%;
+    
+    /* Status colors */
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+    --success: 142 69% 48%;
+    --success-foreground: 0 0% 100%;
+    
+    /* Interactive elements */
+    --border: 210 20% 92%;
+    --input: 210 20% 95%;
+    --ring: 180 100% 42%;
+    
+    /* Premium gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(210 85% 15%), hsl(210 85% 25%));
+    --gradient-secondary: linear-gradient(135deg, hsl(180 100% 42%), hsl(180 100% 52%));
+    --gradient-hero: linear-gradient(135deg, hsl(210 85% 15%) 0%, hsl(180 100% 42%) 100%);
+    --gradient-glow: linear-gradient(135deg, hsl(210 85% 15% / 0.1), hsl(180 100% 42% / 0.1));
+    --gradient-glass: linear-gradient(135deg, hsl(0 0% 100% / 0.8), hsl(0 0% 100% / 0.4));
+    
+    /* Shadows and effects */
+    --shadow-glass: 0 8px 32px hsl(210 85% 15% / 0.05);
+    --shadow-glow: 0 0 60px hsl(180 100% 42% / 0.3);
+    --shadow-premium: 0 25px 60px hsl(210 85% 15% / 0.15);
+    --shadow-float: 0 10px 25px hsl(210 85% 15% / 0.1);
+    
+    /* Animations */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-bounce: all 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+    
+    --radius: 0.75rem;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 210 85% 5%;
+    --foreground: 0 0% 98%;
+    
+    --card: 210 85% 8%;
+    --card-foreground: 0 0% 98%;
+    --glass: 210 85% 8%;
+    --glass-border: 210 60% 15%;
+    
+    --popover: 210 85% 8%;
+    --popover-foreground: 0 0% 98%;
+    
+    --primary: 180 100% 42%;
+    --primary-foreground: 210 85% 5%;
+    --primary-glow: 180 100% 52%;
+    
+    --secondary: 210 85% 15%;
+    --secondary-foreground: 0 0% 98%;
+    --secondary-glow: 210 85% 25%;
+    
+    --muted: 210 60% 12%;
+    --muted-foreground: 210 20% 70%;
+    
+    --accent: 180 100% 42%;
+    --accent-foreground: 210 85% 5%;
+    
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --success: 142 69% 48%;
+    --success-foreground: 0 0% 98%;
+    
+    --border: 210 60% 15%;
+    --input: 210 60% 12%;
+    --ring: 180 100% 42%;
+    
+    --gradient-primary: linear-gradient(135deg, hsl(180 100% 42%), hsl(180 100% 52%));
+    --gradient-secondary: linear-gradient(135deg, hsl(210 85% 15%), hsl(210 85% 25%));
+    --gradient-hero: linear-gradient(135deg, hsl(180 100% 42%) 0%, hsl(210 85% 15%) 100%);
+    --gradient-glow: linear-gradient(135deg, hsl(180 100% 42% / 0.2), hsl(210 85% 15% / 0.1));
+    --gradient-glass: linear-gradient(135deg, hsl(210 85% 8% / 0.8), hsl(210 85% 8% / 0.4));
+    
+    --shadow-glass: 0 8px 32px hsl(0 0% 0% / 0.3);
+    --shadow-glow: 0 0 60px hsl(180 100% 42% / 0.4);
+    --shadow-premium: 0 25px 60px hsl(0 0% 0% / 0.5);
+    --shadow-float: 0 10px 25px hsl(0 0% 0% / 0.3);
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans;
+    font-feature-settings: "cv11", "ss01";
+    font-variation-settings: "opsz" 32;
+  }
+  
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer components {
+  /* Glass morphism effects */
+  .glass {
+    background: var(--gradient-glass);
+    backdrop-filter: blur(20px);
+    border: 1px solid hsl(var(--glass-border));
+    box-shadow: var(--shadow-glass);
+  }
+  
+  .glass-panel {
+    @apply glass rounded-2xl;
+  }
+  
+  /* Premium buttons */
+  .btn-hero {
+    background: var(--gradient-hero);
+    @apply text-white font-semibold px-8 py-4 rounded-xl shadow-lg transition-all duration-300;
+    box-shadow: var(--shadow-glow);
+  }
+  
+  .btn-hero:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-premium);
+  }
+  
+  .btn-glass {
+    @apply glass font-medium px-6 py-3 rounded-lg transition-all duration-300;
+  }
+  
+  .btn-glass:hover {
+    @apply scale-105;
+    box-shadow: var(--shadow-float);
+  }
+  
+  /* Animations */
+  .animate-float {
+    animation: float 6s ease-in-out infinite;
+  }
+  
+  .animate-glow {
+    animation: glow 2s ease-in-out infinite alternate;
+  }
+  
+  .animate-slide-up {
+    animation: slideUp 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+  
+  /* Hover effects */
+  .hover-lift {
+    @apply transition-all duration-300;
+  }
+  
+  .hover-lift:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-float);
+  }
+  
+  /* Typography */
+  .text-gradient {
+    background: var(--gradient-hero);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+  
+  .text-glow {
+    text-shadow: 0 0 20px hsl(var(--accent) / 0.5);
+  }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-20px); }
+}
+
+@keyframes glow {
+  0% { box-shadow: 0 0 20px hsl(var(--accent) / 0.3); }
+  100% { box-shadow: 0 0 40px hsl(var(--accent) / 0.6); }
+}
+
+@keyframes slideUp {
+  0% { 
+    opacity: 0; 
+    transform: translateY(30px); 
+  }
+  100% { 
+    opacity: 1; 
+    transform: translateY(0); 
+  }
+}
